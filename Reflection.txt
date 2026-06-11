@@ -1,0 +1,25 @@
+Name: Bryce Beck
+IDC4140
+
+
+The pages which were calculated to be the most similar to the initial Chicken page were “Chicken as food”, “Laying Hen” and “Red Junglefowl”, the conceptual similarities between “Chicken” and “Laying Hen” or “Chicken as food” are seemingly obvious. Furthermore, after looking at these wikipedia documents the connections become even more evident, with the Red junglefowl being the primary species which gave rise to modern domesticated chickens. In a similar vein, laying hens are another breed of domesticated chickens whose text deals primarily with chickens and eggs, which both also appear in the page for Chicken. Finally, the article for chicken as food makes numerous references to chickens, as well as referencing the breeding and farming of chickens, which makes the similarity to chicken’s article very apparent.
+
+Lemmatization did substantially affect my results, after comparing my raw text files to the post-cleaned (and lemmatized) files it's easy to see that the once readable text documents can be reduced to just root words for easier parsing and frequency counting. When looking at the raw and cleaned files side by side, the effects of text cleaning (and by extension, Lemmatization) become clear, with the text becoming incohesive while remaining technically human readable.
+
+The largest challenges I encountered when creating this web scraping pipeline was navigating the various libraries which were useful for this assignment. After locating the correct functions and potentially useful libraries, the implementation of them was easy by comparison. Another large challenge from this project was narrowing down the text being scraped to only focus on the body of the wikipedia page, before landing on the div tag “bodyContent”, i encountered substantial trouble with the nested tables within the page and the text at the top of the page which deals with disambiguation. I also had trouble with visualizing the data, this was due to my having no idea how to visualize data from a .csv file. However after doing some searching online I settled on using excel to generate heatmaps, rather than using Pandas or one of the several ‘visualization tools’ which come up when searching how to visualize the data. It’s worth noting that the reason the heatmaps are rectangular and are merely screen snips which have been pasted into a pdf is because of my usage of excel and lack of success porting the graphs over to a google doc thereafter.
+
+
+
+
+
+AI Citation: 
+ - Used code completion suggestions from GitHub Copilot integrated into VSCode
+ - Additionally used GitHub Copilot for:
+    - Generated headers which generate correct status code when scraping Wikipedia
+    - Quickly navigating libraries used in this project to find functions relevant to the assignment (ie. "What functions within ___ are useful for [xyz]")
+    - Help with regular expressions
+    - Generating the "printing top similar documents" portion of TFIDFAnalyzer.py and using numpy 
+    - Some of the print statements marked with "# Debugging" were generated using Copilot while troubleshooting
+
+ - Used Google Gemini for tutorial on using excel to generate a heatmap
+ - Also frequently used Google Gemini for quickly looking up how to use various functions in throughout the project (Google AI Search Overview)
